@@ -45,3 +45,24 @@ while(j<=5){
   j++
 }
 
+
+
+// do-while loop - it is used to run block of code repeatdly, even if the comdition is not true it will executed at least one time.
+
+
+//syntax
+
+/*
+do{
+ //code
+}
+ while(condition);
+*/
+
+//eg
+let n = 1;
+
+do {
+  console.log(n);
+  n++;
+} while (n <= 5);
