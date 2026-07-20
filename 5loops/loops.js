@@ -66,3 +66,46 @@ do {
   console.log(n);
   n++;
 } while (n <= 5);
+
+
+
+//for of loop - used in string and arrays and give the each latter of the given charactor.
+
+//syntax
+/*
+for(var of str){
+  //code
+}
+*/
+
+//eg
+
+let str = "naitik";
+let size = 0;
+for( val of str){
+console.log(val);
+size++
+}
+
+
+// for in - it is used in the object and gives the keys
+
+//syntax
+/*
+for(let key in obj){
+   //code
+}
+*/
+
+//eg
+
+let student = {
+fav :"cricket",
+love : "coding",
+doing : "learning",
+};
+
+for (let key in student){
+
+  console.log("key",key,"value", student[key]);
+}
