@@ -11,6 +11,19 @@ let str = "javaScript";
 console.log(str[0])
 console.log(str.length)
 
+//string method
+
+//trim- reduced the white space of the string from the starting and ending.
+str.trim()
+// slice- return all part of string.
+str.slice(Start , end)
+//concate- join s1 with s2
+s1.concat(str)
+// replace- replace specified value to new value
+str.replace(s1,s2)
+//
+
+
 
 //Template literals - a way to have embedded in string.
 
@@ -22,3 +35,6 @@ console.log(temStr);
 
 // \n- give new line
 // \t- tab space
+
+
+
